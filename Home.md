@@ -9,13 +9,13 @@ Then define `<angular-datepicker2></angular-datepicker2>` in template of your co
 
 # Props
 * shownDate : Date
-* selectMode : SelectMode
+* selectMode : [SelectMode](https://github.com/nsnayp13/angular-datepicker2/wiki/Interfaces)
 * weekends : number[]
 * selectedDates : Date[]
 * weekStart : number
-* viewMode : ViewMode | number
+* viewMode : [ViewMode](https://github.com/nsnayp13/angular-datepicker2/wiki/Interfaces) | number
 * vertical : boolean
-* suggest : Suggest
+* suggest : [Suggest](https://github.com/nsnayp13/angular-datepicker2/wiki/Interfaces)
 
 # Events
 * onDayClick : (event)
